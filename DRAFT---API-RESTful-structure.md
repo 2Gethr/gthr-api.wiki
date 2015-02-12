@@ -6,7 +6,6 @@
   <img src="https://cloud.githubusercontent.com/assets/1422403/6173270/e08369ee-b2e6-11e4-8f46-e51c1348b64c.jpg"/>
 </p>
 
-
 ## Ressources
 
 ### Users :monkey:
@@ -36,13 +35,13 @@
 
 `GET /users/:id/subscriptions/:location_id`
 
-*A user subscribe to locations, which explains the `:location_id`*
+*A user subscribes to locations, which explains the `:location_id`*
 
 #### Get user's events
 
 `GET /users/:id/events`
 
-*Those are events the user participate to*
+*Those are events in which the user participates*
 
 #### Get a single user's event
 
