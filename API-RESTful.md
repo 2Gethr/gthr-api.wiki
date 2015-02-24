@@ -34,3 +34,7 @@
 `GET /users/:id/events`
 
 *Those are events in which the user participates*
+
+### Locations
+
+### Subscriptions
