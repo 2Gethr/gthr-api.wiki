@@ -16,8 +16,6 @@
 |---------------|--------------------------|-----------------|
 | id            | Identifier               | int             |
 | name          | Friendly identifier      | string          |
-| events        | Participated events      | array[Event]    |
-| subscriptions | Locations' subscriptions | array[Location] |
 
 #### List all users
 
@@ -31,18 +29,8 @@
 
 `GET /users/:id/subscriptions`
 
-#### Get a single user' subscription
-
-`GET /users/:id/subscriptions/:location_id`
-
-*A user subscribes to locations, which explains the `:location_id`*
-
 #### Get user's events
 
 `GET /users/:id/events`
 
 *Those are events in which the user participates*
-
-#### Get a single user's event
-
-`GET /users/:id/events/:event_id`
